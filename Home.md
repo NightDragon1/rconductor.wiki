@@ -1,5 +1,5 @@
-> **Version:** applies to RCONductor 1.0, the released version, and to 1.1
-> on `main`. Items marked (1.1) are new in 1.1 and not in 1.0.
+> **Version:** applies to RCONductor 1.1. Parts marked (new in 1.1)
+> are not in 1.0.
 
 # RCONductor
 
@@ -37,10 +37,10 @@ the label `rconductor.manage=true`.
   labeled containers, paired with pinned keys.
 - Web interface in dark and light design, also on a phone.
 - Signed images for amd64 and arm64 on Docker Hub and ghcr.io, with SBOM.
-- (1.1) Two-factor sign-in with an authenticator app, mail over SMTP for its
+- (new in 1.1) Two-factor sign-in with an authenticator app, mail over SMTP for its
   recovery.
-- (1.1) Command templates per server and one command to several servers at once.
-- (1.1) Game version, ports and volumes on the cards; topology page.
+- (new in 1.1) Command templates per server and one command to several servers at once.
+- (new in 1.1) Game version, ports and volumes on the cards; topology page.
 
 The full list per version is in the
 [changelog](https://github.com/NightDragon1/rconductor/blob/main/CHANGELOG.md).

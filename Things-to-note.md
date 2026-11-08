@@ -1,5 +1,5 @@
-> **Version:** applies to RCONductor 1.0, the released version, and to 1.1
-> on `main`. Items marked (1.1) are new in 1.1 and not in 1.0.
+> **Version:** applies to RCONductor 1.1. Parts marked (new in 1.1)
+> are not in 1.0.
 
 Notes for running RCONductor.
 
@@ -82,7 +82,7 @@ refuses the agent with the reason `version`; the hint is in both logs, and the
 agent keeps trying until the versions match. RCON and the rest of the panel
 keep working in the meantime.
 
-(1.1) Within a major version a panel works with every older agent: the agent
+(new in 1.1) Within a major version a panel works with every older agent: the agent
 reports what it can do, and the panel hides what it cannot. A newer agent with
 an older panel is not supported.
 

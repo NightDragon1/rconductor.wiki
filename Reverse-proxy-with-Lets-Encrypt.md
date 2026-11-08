@@ -1,5 +1,5 @@
-> **Version:** applies to RCONductor 1.0, the released version, and to 1.1
-> on `main`. Nothing on this page differs between them.
+> **Version:** applies to RCONductor 1.1. Parts marked (new in 1.1)
+> are not in 1.0.
 
 The panel's web port speaks plain HTTP. This page puts it behind
 [jonasal/nginx-certbot](https://github.com/JonasAlfredsson/docker-nginx-certbot),

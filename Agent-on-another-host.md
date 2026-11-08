@@ -1,5 +1,5 @@
-> **Version:** applies to RCONductor 1.0, the released version, and to 1.1
-> on `main`. Items marked (1.1) are new in 1.1 and not in 1.0.
+> **Version:** applies to RCONductor 1.1. Parts marked (new in 1.1)
+> are not in 1.0.
 
 One agent runs on each game host. It controls the containers there for the
 panel: status, metrics, logs, start, stop and restart. It cannot create,
@@ -137,5 +137,5 @@ needs. The guide in the repository has a tested example:
 
 Update the panel first, then the agents. Panel and agent must have the same
 major version; otherwise the panel refuses the agent with the reason `version`,
-and the agent keeps trying until the versions match. (1.1) A panel works with
+and the agent keeps trying until the versions match. (new in 1.1) A panel works with
 every older agent of its major version and hides what that agent cannot do.
