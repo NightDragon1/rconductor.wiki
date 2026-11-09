@@ -55,6 +55,7 @@ The full list per version is in the
 | [Agent on another host](Agent-on-another-host) | game hosts apart from the panel |
 | [Things to note](Things-to-note) | backups, keys, updates, versions, HTTPS |
 | [Configuration](Configuration) | every environment variable and setting |
+| [Supported games](Supported-games) | shipped game profiles with protocol, version, status and sources |
 
 ## Links
 

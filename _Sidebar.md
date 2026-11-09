@@ -7,3 +7,4 @@
 - [Agent on another host](Agent-on-another-host)
 - [Things to note](Things-to-note)
 - [Configuration](Configuration)
+- [Supported games](Supported-games)
