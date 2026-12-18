@@ -1,4 +1,4 @@
-> **Version:** applies to RCONductor 1.1. Parts marked (new in 1.1)
+> **Version:** applies to RCONductor 1.4. Parts marked (new in 1.1)
 > are not in 1.0.
 
 One agent runs on each game host. It controls the containers there for the

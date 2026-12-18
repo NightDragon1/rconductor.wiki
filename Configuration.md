@@ -1,5 +1,5 @@
-> **Version:** applies to RCONductor 1.1. Parts marked (new in 1.1)
-> are not in 1.0.
+> **Version:** applies to RCONductor 1.4. Parts marked (new in 1.4) are not in 1.3,
+> parts marked (new in 1.1) are not in 1.0.
 
 Only start-up and infrastructure are set by environment variables; everything
 that changes during operation is a setting in the panel. All variables are
@@ -133,6 +133,16 @@ are written like `24h`, `15m`, `30s`.
 | `smtp.timeout` (new in 1.1) | duration | 10s | 1s to 5m | longest time for one mail, from connecting to the end |
 | `smtp.test_per_minute` (new in 1.1) | number | 5 | 1 to 60 | test mails per user and minute |
 | `ui.shortcuts_enabled` | boolean | off | on, off | keyboard shortcuts for everyone |
+
+## Settings of accounts (new in 1.4)
+
+Two more settings in the panel, set by the RCON admin under Settings. Both are
+durations.
+
+| Setting | Type | Default | Allowed | Purpose |
+| --- | --- | --- | --- | --- |
+| `accounts.unassigned_retention` | duration | 90 days | 8 days to 10 years | how long an account without assignment lasts before it is deleted; mails go out 14, 7 and 2 days before |
+| `email.confirm_lifetime` | duration | 24h | 10m to 7 days | validity of the link that confirms a new mail address |
 
 ## Mail (SMTP) (new in 1.1)
 

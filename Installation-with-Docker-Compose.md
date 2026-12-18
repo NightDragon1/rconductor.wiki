@@ -1,4 +1,4 @@
-> **Version:** applies to RCONductor 1.1. Parts marked (new in 1.1)
+> **Version:** applies to RCONductor 1.4. Parts marked (new in 1.1)
 > are not in 1.0.
 
 Panel and agent on one host in one Compose file. The repository has the same
@@ -86,7 +86,7 @@ a few seconds; if `grep` finds no password yet, run the last command again.
    pairing the token is not needed again and may stay in `.env`.
 3. Give your game containers the label `rconductor.manage=true`; the agent
    manages only those.
-4. Under **Servers and groups**, choose **New server**: name, game profile,
+4. Under **Servers**, tab **Manage servers**, choose **New server**: name, game profile,
    host, RCON port and password, and optionally agent and container.
 
 ## Updating

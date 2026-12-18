@@ -1,5 +1,5 @@
-> **Version:** applies to RCONductor 1.1. Parts marked (new in 1.1)
-> are not in 1.0.
+> **Version:** applies to RCONductor 1.4. Parts marked (new in 1.4) are not in 1.3,
+> parts marked (new in 1.1) are not in 1.0.
 
 Notes for running RCONductor.
 
@@ -72,6 +72,16 @@ use its exact tag such as `1.0`.
 - On the first start after an update the panel migrates the database by itself
   and writes a backup first. Going back to an older version after a migration
   is not supported; to go back, restore that backup and start the old version.
+- (new in 1.4) The update from 1.3 rebuilds the rights once, after the backup, all or
+  nothing. Server groups and user groups are replaced by zones: each server admin scope
+  becomes server admin of every server of the group; people with the same rights on the
+  same servers share a zone, named after the group if one fits, otherwise Zone 1, Zone 2,
+  and so on; each moderator and supporter gets one assignment per zone with the combined
+  command list; servers nobody works on go to Unassigned. Accounts with neither a server
+  admin role nor an assignment start their countdown to deletion at the update; nobody is
+  deleted at once. The audit entry `model.migrated` and the log line
+  `db.migrate.rights_model_report` list what went and what changed. Check the zones
+  afterwards; see [Roles and rights](Roles-and-rights).
 - A new major version (such as 2) can be incompatible. Read its release notes
   before you change the tag.
 

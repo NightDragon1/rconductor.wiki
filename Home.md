@@ -1,5 +1,5 @@
-> **Version:** applies to RCONductor 1.1. Parts marked (new in 1.1)
-> are not in 1.0.
+> **Version:** applies to RCONductor 1.4. Parts marked (new in 1.4) are not in 1.3,
+> parts marked (new in 1.1) are not in 1.0.
 
 # RCONductor
 
@@ -28,9 +28,9 @@ the label `rconductor.manage=true`.
 ## What it can do
 
 - Local users with four roles (RCON admin, server admin, moderator, supporter),
-  groups, invitations and an emergency admin.
+  invitations and an emergency admin.
 - Game servers over Source RCON, game profiles with a command catalog, command
-  lists per moderator group.
+  lists per area.
 - Console for admins, command page with fields for moderators and supporters,
   history and audit log.
 - Host agent for Docker: status, metrics, logs, start, stop and restart of
@@ -41,6 +41,7 @@ the label `rconductor.manage=true`.
   recovery.
 - (new in 1.1) Command templates per server and one command to several servers at once.
 - (new in 1.1) Game version, ports and volumes on the cards; topology page.
+- (new in 1.4) Rights per server: server admins, areas, zones and assignments instead of server and user groups.
 
 The full list per version is in the
 [changelog](https://github.com/NightDragon1/rconductor/blob/main/CHANGELOG.md).
@@ -56,6 +57,11 @@ The full list per version is in the
 | [Things to note](Things-to-note) | backups, keys, updates, versions, HTTPS |
 | [Configuration](Configuration) | every environment variable and setting |
 | [Supported games](Supported-games) | shipped game profiles with protocol, version, status and sources |
+| [Roles and rights](Roles-and-rights) (new in 1.4) | who may do what, per server |
+| [Areas and zones](Areas-and-zones) (new in 1.4) | how servers and server admins group, and what happens when admins change |
+| [Assignments](Assignments) (new in 1.4) | moderators and supporters in zones, approval, leaving |
+| [Invitations](Invitations) (new in 1.4) | links for new and existing accounts |
+| [Accounts without assignment](Accounts-without-assignment) (new in 1.4) | countdown to deletion |
 
 ## Links
 
